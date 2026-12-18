@@ -22,7 +22,7 @@ export interface WeddingConfig {
 export const weddingConfig: WeddingConfig = {
   bismillahArabic: 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ',
   familyLine:
-    'With the blessings of Almighty Allah, Mrs. & Mr. Irfan Navadia and family cordially invite you to a blessed Mehfil-e-Naat on the joyous occasion of the wedding of their beloved son',
+    'With the blessings of Almighty Allah, Mr. & Mrs. Irfan Navadia and family cordially invite you to a blessed Mehfil-e-Naat on the joyous occasion of the wedding of their beloved son',
   openingMessage:
     'Indeed, Allah and His angels send blessings upon the Prophet. O you who believe, send blessings upon him and much salutation.',
   groomName: 'Muhammad Huzaifa',
