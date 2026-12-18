@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-script: 'Great Vibes', Georgia, cursive;
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --linen-bg: #e7ddd0;
+    --ivory-card: #f7f0e6;
+    --ivory-soft: #efe5d7;
+    --emerald-deep: #0b4430;
+    --emerald-ink: #143d2d;
+    --sage-muted: #465a4f;
+    --gold-champagne: #c69f52;
+    --gold-light: #e5ca88;
+  }
+
+  html,
+  body,
+  #root {
+    position: fixed;
+    inset: 0;
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden !important;
+    overscroll-behavior: none;
+    background-color: #e7ddd0;
+    font-family: var(--font-serif);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.font-prose {
+  font-family: var(--font-serif);
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+  -webkit-appearance: none !important;
+}
+
+.no-scrollbar::-webkit-scrollbar-track,
+.no-scrollbar::-webkit-scrollbar-thumb {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+/* Sleek modern brushed champagne-gold scroll rod */
+.scroll-rod-cylinder {
+  background: linear-gradient(
+    180deg,
+    #8d6e35 0%,
+    #cfa960 22%,
+    #f6e7bd 46%,
+    #d6b267 68%,
+    #9f7c3b 88%,
+    #6b501f 100%
+  );
+  box-shadow:
+    0 6px 16px rgba(42, 32, 18, 0.28),
+    0 2px 5px rgba(42, 32, 18, 0.2),
+    inset 0 1px 1px rgba(255, 250, 232, 0.75);
+}
+
+.scroll-rod-collar {
+  background: linear-gradient(
+    180deg,
+    #755925 0%,
+    #bfa05a 28%,
+    #fbf0d0 50%,
+    #b59148 76%,
+    #5c4317 100%
+  );
+}
+
+/* Crisp warm ivory cotton stationery paper */
+.scroll-paper-surface {
+  background-color: #f7f0e6;
+  background-image:
+    radial-gradient(ellipse 85% 75% at 50% 42%, rgba(255, 252, 246, 0.75) 0%, rgba(244, 235, 222, 0.92) 72%, rgba(232, 220, 203, 0.98) 100%);
+}
